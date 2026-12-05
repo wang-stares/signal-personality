@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>亲密关系接收器 · 你不是不在乎，你只是在等对方先开口</title>
+<meta name="description" content="20 道题，3 分钟。测出你在亲密关系里，是怎么接收和发出信号的。16 种关系人格。">
+<meta name="theme-color" content="#0B0D1A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="亲密关系接收器 · 你不是不在乎，你只是在等对方先开口">
+<meta property="og:description" content="20 道题，16 种关系人格：秒回本人、隔夜清单、假装不在意、永久静音……你是哪一种？">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D1A'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23FF8FA3'/%3E%3Ccircle cx='32' cy='32' r='16' stroke='%23FF8FA3' stroke-width='2' fill='none' opacity='.5'/%3E%3Ccircle cx='32' cy='32' r='25' stroke='%238FA6FF' stroke-width='1.5' fill='none' opacity='.3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="nav">
+  <a class="brand" href="index.html">SIGNAL<span>亲密关系接收器</span></a>
+  <nav>
+    <a href="#gallery">16 种</a>
+    <a href="#about">说明</a>
+  </nav>
+</header>
+
+<main>
+<section id="view-home" class="view on">
+  <div class="wrap">
+    <div class="hero">
+      <div id="friendbar" class="friendbar" hidden></div>
+      <div class="chatpeek" aria-hidden="true">
+        <div class="bubble them">在干嘛</div>
+        <div class="bubble me">没事。</div>
+        <div class="bubble them">那就好</div>
+        <div class="typing"><i></i><i></i><i></i><span>对方正在输入…</span></div>
+      </div>
+      <h1>你不是不在乎<br>你只是在等<br><em>对方先开口</em>。</h1>
+      <p class="lede">20 道题，3 分钟。测出你在亲密关系里，是怎么接收和发出信号的。<br>不登录、不上传，答案只留在你的手机里。</p>
+      <div class="actions">
+        <button class="btn primary" data-go="test">开始测试 →</button>
+        <a class="btn ghost" href="#gallery">先看 16 种</a>
+      </div>
+      <div class="meta">16 种关系人格 · 20 题 · 3 分钟 · 不收集任何数据</div>
+    </div>
+
+    <section class="block">
+      <div class="slabel">/ 你为什么总是那个「没事」的人</div>
+      <h2 class="sect-title">你把想说的话，<br>都存在了草稿箱。</h2>
+      <div class="cols">
+        <div class="col"><div class="num">01</div><h3>你先问「怎么了」</h3><p>他一沉默，你就开始自查：是我说错什么了吗。你把对方的情绪，当成了自己的考题。</p></div>
+        <div class="col"><div class="num">02</div><h3>你把在意调成静音</h3><p>「我不在意」说得太多次，连你都以为是真的。可你半夜还在看他三小时前的那句「睡了」。</p></div>
+        <div class="col"><div class="num">03</div><h3>你在等一个信号</h3><p>不是不想说，是想确认说了不会被当成麻烦。你要的不是他猜中，是他愿意问一句。</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <div class="slabel">/ 说明</div>
+      <h2 class="sect-title">测的是你的习惯，<br>不是你的爱有多少。</h2>
+      <div class="about">
+        <p><strong>不是心理诊断。</strong>没有量表、没有常模。它只是把你反复做的那几个动作，起了个名字。</p>
+        <p><strong>不采集任何数据。</strong>没有服务器、没有埋点。所有计算都在浏览器里完成，不会传到任何地方。</p>
+        <p><strong>如果你在一段让你越来越小心的关系里。</strong>那不是你太敏感。先保住自己的边界，必要时找专业帮助。</p>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section id="view-test" class="view">
+  <div class="testbar">
+    <div class="wrap">
+      <span id="stepText">01 / 20</span>
+      <div class="pbar"><i id="pbar"></i></div>
+      <span id="pctText">0%</span>
+    </div>
+  </div>
+  <div class="wrap"><div class="qwrap" id="qwrap"></div></div>
+</section>
+
+<section id="loading" class="view">
+  <div>
+    <div class="loadcore" id="loadcore">正在回放你们的聊天记录</div>
+    <div class="loadbar"><i></i></div>
+    <div class="loadtip">READING SIGNAL…</div>
+  </div>
+</section>
+
+<section id="view-result" class="view">
+  <div class="wrap result" id="resultWrap"></div>
+</section>
+
+<section id="view-gallery" class="view">
+  <div class="wrap gallery">
+    <div class="slabel">/ 16 种接收方式</div>
+    <h2 class="sect-title">16 种关系人格，<br>你和你的那个人，是哪一种。</h2>
+    <div class="ggrid" id="ggrid"></div>
+    <div class="after" style="margin-top:34px">
+      <button data-go="home">← 回到首页</button>
+      <button data-go="test">直接测一次</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>SIGNAL · 亲密关系接收器 · 2026</span>
+  <span>仅供娱乐 · 不构成任何建议</span>
+</footer>
+
+<div id="modal"><div class="modalbox"><button class="close" id="modalClose">✕</button><div id="modalBody"></div></div></div>
+
+<div id="posterbox">
+  <button class="posterclose" id="posterClose">✕</button>
+  <canvas id="poster"></canvas>
+  <div class="posterbtns">
+    <a class="btn primary" id="posterDownload" download="亲密关系接收器.png">下载图片</a>
+    <button class="btn ghost" id="posterCopy">复制文案</button>
+  </div>
+  <div class="posterhint">手机上可长按图片保存 · 发出去时别忘了带上你的类型</div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
