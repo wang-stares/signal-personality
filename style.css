@@ -86,7 +86,9 @@ h1 em{font-style:normal;background:linear-gradient(100deg,var(--pink),var(--blue
 .qfoot{display:flex;justify-content:space-between;align-items:center;margin-top:26px;font-size:12.5px;color:var(--dim)}
 .qfoot button{background:none;border:0;color:var(--dim);font-size:12.5px;cursor:pointer;padding:6px 0}
 
-#loading{min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center}
+/* 加载（用 .on 控制） */
+#loading{display:none;min-height:78vh;align-items:center;justify-content:center;text-align:center}
+#loading.on{display:flex}
 .loadcore{font-family:"Noto Serif SC",serif;font-size:17px;margin-bottom:24px}
 .loadbar{width:200px;height:2px;background:rgba(242,240,255,.15);margin:0 auto;overflow:hidden}
 .loadbar i{display:block;height:100%;width:42%;background:var(--pink);animation:slide 1.15s infinite ease-in-out}
